@@ -2,9 +2,9 @@
   "publication": "The -1 Guarantee",
   "publisher": "Massimiliano Banini",
   "source": "https://theminusoneguarantee.substack.com/",
-  "snapshot_date": "2026-11-28",
-  "last_recorded_publication_date": "2026-11-28",
-  "count": 319,
+  "snapshot_date": "2026-11-29",
+  "last_recorded_publication_date": "2026-11-29",
+  "count": 320,
   "records": [
     {
       "id": "SUB-001",
@@ -2289,6 +2289,16 @@
       "title": "The Negative Price Discipline Is Not for People Who Want to Keep Their Excuses",
       "subtitle": "",
       "url": "https://theminusoneguarantee.substack.com/p/the-negative-price-discipline-is",
+      "metadata_status": "provvisorio_da_verificare_con_mappa_editoriale",
+      "title_may_be_truncated": false,
+      "source": "public_github_sitemap"
+    },
+    {
+      "id": "SUB-320",
+      "date": "2026-11-29",
+      "title": "China Is Teaching Kids AI. Who’s Teaching Them to Own the Consequences?",
+      "subtitle": "",
+      "url": "https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching",
       "metadata_status": "provvisorio_da_verificare_con_mappa_editoriale",
       "title_may_be_truncated": false,
       "source": "public_github_sitemap"
