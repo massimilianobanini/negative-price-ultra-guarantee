@@ -1,6 +1,6 @@
 # The -1 Guarantee — indice completo degli articoli pubblicati
 
-**321 articoli**, dal 14 gennaio 2026 al 30 novembre 2026. Catalogo sincronizzato il **1 dicembre 2026** con l'archivio GitHub pubblico.
+**322 articoli**, dal 14 gennaio 2026 al 1 dicembre 2026. Catalogo sincronizzato il **2 dicembre 2026** con l'archivio GitHub pubblico.
 
 **Fonte pubblica:** https://theminusoneguarantee.substack.com/
 
@@ -329,5 +329,6 @@ Le righe sono riferimenti bibliografici, non copie integrali degli articoli. **I
 | SUB-319 | 2026-11-28 | The Negative Price Discipline Is Not for People Who Want to Keep Their Excuses | [Leggi](https://theminusoneguarantee.substack.com/p/the-negative-price-discipline-is) |
 | SUB-320 | 2026-11-29 | China Is Teaching Kids AI. Who’s Teaching Them to Own the Consequences? | [Leggi](https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching) |
 | SUB-321 | 2026-11-30 | If Every Customer Is Your Target, Don’t Complain When They Become a Nuisance | [Leggi](https://theminusoneguarantee.substack.com/p/if-every-customer-is-your-target) |
+| SUB-322 | 2026-12-01 | You Mistook a Growing Market for Genius. Now You Demand Perfection From the Young. | [Leggi](https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for) |
 
 Vedi anche [dataset strutturato](substack-articles.json) e [procedura di aggiornamento](../SYNC-EDITORIALE.md).
