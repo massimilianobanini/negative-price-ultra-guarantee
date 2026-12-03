@@ -2,9 +2,9 @@
   "publication": "The -1 Guarantee",
   "publisher": "Massimiliano Banini",
   "source": "https://theminusoneguarantee.substack.com/",
-  "snapshot_date": "2026-12-02",
-  "last_recorded_publication_date": "2026-12-01",
-  "count": 322,
+  "snapshot_date": "2026-12-03",
+  "last_recorded_publication_date": "2026-12-02",
+  "count": 323,
   "records": [
     {
       "id": "SUB-001",
@@ -2319,6 +2319,16 @@
       "title": "You Mistook a Growing Market for Genius. Now You Demand Perfection From the Young.",
       "subtitle": "",
       "url": "https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for",
+      "metadata_status": "provvisorio_da_verificare_con_mappa_editoriale",
+      "title_may_be_truncated": false,
+      "source": "public_github_sitemap"
+    },
+    {
+      "id": "SUB-323",
+      "date": "2026-12-02",
+      "title": "The Cost of Disorganization: Stop Blaming Workers for Management’s Mess",
+      "subtitle": "",
+      "url": "https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop",
       "metadata_status": "provvisorio_da_verificare_con_mappa_editoriale",
       "title_may_be_truncated": false,
       "source": "public_github_sitemap"
